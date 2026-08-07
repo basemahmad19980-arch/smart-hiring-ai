@@ -1,0 +1,218 @@
+[
+  {
+    "file": "1.pdf",
+    "chunk_id": 0,
+    "section": "name",
+    "text": "\"John W. Smith\""
+  },
+  {
+    "file": "1.pdf",
+    "chunk_id": 1,
+    "section": "summary",
+    "text": "\"Four years experience in early childhood development with a diverse background in the care of special needs children and adults.\""
+  },
+  {
+    "file": "1.pdf",
+    "chunk_id": 2,
+    "section": "experience",
+    "text": "[{\"job_title\": \"Counseling Supervisor\", \"company\": \"The Wesley Center\", \"location\": \"Little Rock, Arkansas\", \"dates\": \"1999-2002\", \"responsibilities\": [\"Determined work placement for 150 special needs adult clients.\", \"Maintained client databases and records.\", \"Coordinated client contact with local health care professionals on a monthly basis.\", \"Managed 25 volunteer workers.\", \"Coordinated service assignments for 20 part-time counselors and 100 client families.\", \"Oversaw daily activity and outing planning for 100 clients.\", \"Assisted families of special needs clients with researching financial assistance and healthcare.\", \"Assisted teachers with managing daily classroom activities.\", \"Oversaw daily and special student activities.\"]}, {\"job_title\": \"Client Specialist\", \"company\": \"Rainbow Special Care Center\", \"location\": \"Little Rock, Arkansas\", \"dates\": \"1997-1999\", \"responsibilities\": []}, {\"job_title\": \"Teacher\\u2019s Assistant\", \"company\": \"Cowell Elementary\", \"location\": \"Conway, Arkansas\", \"dates\": \"1996-1997\", \"responsibilities\": []}]"
+  },
+  {
+    "file": "1.pdf",
+    "chunk_id": 3,
+    "section": "education",
+    "text": "[{\"school\": \"University of Arkansas at Little Rock\", \"location\": \"Little Rock, AR\", \"degrees\": [{\"degree\": \"BS in Early Childhood Development\", \"year\": \"1999\", \"gpa\": \"3.8\"}, {\"degree\": \"BA in Elementary Education\", \"year\": \"1998\", \"gpa\": \"3.5\"}], \"overall_gpa\": \"3.4\", \"honors\": [\"Dean\\u2019s List\", \"Chancellor\\u2019s List\"]}]"
+  },
+  {
+    "file": "2.pdf",
+    "chunk_id": 0,
+    "section": "name",
+    "text": "\"Christopher Morgan\""
+  },
+  {
+    "file": "2.pdf",
+    "chunk_id": 1,
+    "section": "summary",
+    "text": "\"Provide analysis data support in a company as Data Analyst.\""
+  },
+  {
+    "file": "2.pdf",
+    "chunk_id": 2,
+    "section": "skills",
+    "text": "[\"Microsoft Word\", \"Excel\", \"Access\", \"Microsoft Office Access\", \"Oracle 8i\", \"SPSS\", \"STATA\", \"C++\", \"SQL\", \"HTML\"]"
+  },
+  {
+    "file": "2.pdf",
+    "chunk_id": 3,
+    "section": "experience",
+    "text": "[{\"company\": \"GHT Company\", \"location\": \"Madrid Spain\", \"role\": \"Data Analyst\", \"start_date\": \"04/2014\", \"end_date\": \"04/018\", \"responsibilities\": [\"Establish operation strategy in a team for improving sales\", \"Prepare data and information for making regular report data analysis\", \"Perform data analysis for complex data and files\"]}, {\"company\": \"Startup Corporation\", \"location\": \"Madrid Spain\", \"role\": \"Data Analyst\", \"start_date\": \"03/2012\", \"end_date\": \"05/2014\", \"responsibilities\": [\"Composed Java program for interfacing with Oracle database\", \"Performed data analysis especially financial data\", \"Performed statistical data analysis using STATA\", \"Showed data analysis in regular meetings for creating new program\"]}]"
+  },
+  {
+    "file": "2.pdf",
+    "chunk_id": 4,
+    "section": "education",
+    "text": "[{\"institution\": \"Technical University of Madrid\", \"degree\": \"Bachelor Degree of Computer Science\", \"start_date\": \"2004\", \"end_date\": \"2008\"}, {\"institution\": \"Technical University of Madrid\", \"degree\": \"Certified as Data Analyst, Data Analyst Certification\", \"start_date\": \"2002\", \"end_date\": \"2004\"}]"
+  },
+  {
+    "file": "3.pdf",
+    "chunk_id": 0,
+    "section": "name",
+    "text": "\"Christopher Morgan\""
+  },
+  {
+    "file": "3.pdf",
+    "chunk_id": 1,
+    "section": "summary",
+    "text": "\"Senior Web Developer specializing in front end development. Experienced with all stages of the development cycle for dynamic web projects. Well-versed in numerous programming languages including HTML5, PHP OOP, JavaScript, CSS, MySQL. Strong background in project management and customer relations.\""
+  },
+  {
+    "file": "3.pdf",
+    "chunk_id": 2,
+    "section": "skills",
+    "text": "[\"HTML5\", \"PHP OOP\", \"JavaScript\", \"CSS\", \"MySQL\", \"Project management\", \"Strong decision maker\", \"Complex problem solver\", \"Creative design\", \"Innovative\", \"Service-focused\", \"SQL\"]"
+  },
+  {
+    "file": "3.pdf",
+    "chunk_id": 3,
+    "section": "experience",
+    "text": "[{\"role\": \"Web Developer\", \"company\": \"Luna Web Design\", \"location\": \"New York\", \"period\": \"09/2015 to 05/2019\", \"description\": [\"Cooperate with designers to create clean interfaces and simple, intuitive interactions and experiences.\", \"Develop project concepts and maintain optimal workflow.\", \"Work with senior developer to manage large, complex design projects for corporate clients.\", \"Complete detailed programming and development tasks for front end public and internal websites as well as challenging back-end server code.\", \"Carry out quality assurance tests to discover errors and optimize usability.\"]}]"
+  },
+  {
+    "file": "3.pdf",
+    "chunk_id": 4,
+    "section": "education",
+    "text": "[{\"degree\": \"Bachelor of Science: Computer Information Systems\", \"institution\": \"Columbia University, NY\", \"year\": \"2014\"}]"
+  },
+  {
+    "file": "3.pdf",
+    "chunk_id": 5,
+    "section": "certifications",
+    "text": "[\"PHP Framework (certificate): Zend, Codeigniter, Symfony.\"]"
+  },
+  {
+    "file": "3.pdf",
+    "chunk_id": 6,
+    "section": "languages",
+    "text": "[{\"language\": \"Spanish\", \"proficiency\": \"C2\"}, {\"language\": \"Chinese\", \"proficiency\": \"A1\"}, {\"language\": \"German\", \"proficiency\": \"A2\"}]"
+  },
+  {
+    "file": "3.pdf",
+    "chunk_id": 7,
+    "section": "hobbies",
+    "text": "[\"Writing\", \"Sketching\", \"Photography\", \"Design\"]"
+  },
+  {
+    "file": "4.pdf",
+    "chunk_id": 0,
+    "section": "name",
+    "text": "\"CHRISTOPER MORGAN\""
+  },
+  {
+    "file": "4.pdf",
+    "chunk_id": 1,
+    "section": "summary",
+    "text": "\"Senior Web Developer specializing in front end development. Experienced with all stages of the development cycle for dynamic web projects. Well-versed in numerous programming languages including HTML5, PHP OOP, JavaScript, CSS, MySQL. Strong background in project management and customer relations.\""
+  },
+  {
+    "file": "4.pdf",
+    "chunk_id": 2,
+    "section": "skills",
+    "text": "[\"Project management\", \"Strong decision maker\", \"Complex problem solver\", \"Creative design\", \"Innovative\", \"Service-focused\", \"HTML5\", \"PHP OOP\", \"JavaScript\", \"CSS\", \"MySQL\", \"SQL\"]"
+  },
+  {
+    "file": "4.pdf",
+    "chunk_id": 3,
+    "section": "experience",
+    "text": "[{\"role\": \"Web Developer\", \"company\": \"Luna Web Design\", \"location\": \"New York\", \"duration\": \"09/2015 to 05/2019\", \"responsibilities\": [\"Cooperate with designers to create clean interfaces and simple, intuitive interactions and experiences.\", \"Develop project concepts and maintain optimal workflow.\", \"Work with senior developer to manage large, complex design projects for corporate clients.\", \"Complete detailed programming and development tasks for front end public and internal websites as well as challenging back-end server code.\", \"Carry out quality assurance tests to discover errors and optimize usability.\"]}]"
+  },
+  {
+    "file": "4.pdf",
+    "chunk_id": 4,
+    "section": "education",
+    "text": "[{\"degree\": \"Bachelor of Science: Computer Information Systems\", \"institution\": \"Columbia University, NY\", \"year\": \"2014\"}]"
+  },
+  {
+    "file": "4.pdf",
+    "chunk_id": 5,
+    "section": "certifications",
+    "text": "[\"PHP Framework (certificate): Zend, Codeigniter, Symfony.\"]"
+  },
+  {
+    "file": "4.pdf",
+    "chunk_id": 6,
+    "section": "languages",
+    "text": "[{\"language\": \"Spanish\", \"proficiency\": \"C2\"}, {\"language\": \"Chinese\", \"proficiency\": \"A1\"}, {\"language\": \"German\", \"proficiency\": \"A2\"}]"
+  },
+  {
+    "file": "5.pdf",
+    "chunk_id": 0,
+    "section": "name",
+    "text": "\"CHRISTOPHER MORGAN\""
+  },
+  {
+    "file": "5.pdf",
+    "chunk_id": 1,
+    "section": "summary",
+    "text": "\"Senior Web Developer specializing in front end development. Experienced with all stages of the development cycle for dynamic web projects. Well-versed in numerous programming languages including HTML5, PHP OOP, JavaScript, CSS, MySQL. Strong background in project management and customer relations.\""
+  },
+  {
+    "file": "5.pdf",
+    "chunk_id": 2,
+    "section": "skills",
+    "text": "[\"HTML5\", \"PHP OOP\", \"JavaScript\", \"CSS\", \"MySQL\", \"Project management\", \"Strong decision maker\", \"Complex problem solver\", \"Creative design\", \"Innovative\", \"Service-focused\", \"SQL\"]"
+  },
+  {
+    "file": "5.pdf",
+    "chunk_id": 3,
+    "section": "experience",
+    "text": "[{\"role\": \"Web Developer\", \"company\": \"Luna Web Design\", \"location\": \"New York\", \"period\": \"09/2015 to 05/2019\", \"description\": [\"Cooperate with designers to create clean interfaces and simple, intuitive interactions and experiences.\", \"Develop project concepts and maintain optimal workflow.\", \"Work with senior developer to manage large, complex design projects for corporate clients.\", \"Complete detailed programming and development tasks for front end public and internal websites as well as challenging back-end server code.\", \"Carry out quality assurance tests to discover errors and optimize usability.\"]}]"
+  },
+  {
+    "file": "5.pdf",
+    "chunk_id": 4,
+    "section": "education",
+    "text": "[{\"degree\": \"Bachelor of Science: Computer Information Systems\", \"institution\": \"Columbia University, NY\", \"period\": \"2014-2019\"}]"
+  },
+  {
+    "file": "5.pdf",
+    "chunk_id": 5,
+    "section": "certifications",
+    "text": "[{\"name\": \"PHP Framework (certificate): Zend, Codeigniter, Symfony\"}]"
+  },
+  {
+    "file": "5.pdf",
+    "chunk_id": 6,
+    "section": "languages",
+    "text": "[{\"language\": \"Spanish\", \"proficiency\": \"C2\"}, {\"language\": \"Chinese\", \"proficiency\": \"A1\"}]"
+  },
+  {
+    "file": "6.pdf",
+    "chunk_id": 0,
+    "section": "name",
+    "text": "\"Elizabeth Holmes\""
+  },
+  {
+    "file": "6.pdf",
+    "chunk_id": 1,
+    "section": "summary",
+    "text": "\"Store Manager equipped with extensive experience in automotive sales management. Employs excellent leadership skills and multi-tasking strengths. Demonstrated ability to improve store operations, increase top line sales, and reduce costs.\""
+  },
+  {
+    "file": "6.pdf",
+    "chunk_id": 2,
+    "section": "skills",
+    "text": "[\"Results-oriented\", \"Revenue generation\", \"Business development\", \"Effective marketing\", \"Organisational capacity\", \"Operability and commitment\", \"Ability to motivate staff and maintain good relations\", \"Resistance to stress\", \"Good manners\"]"
+  },
+  {
+    "file": "6.pdf",
+    "chunk_id": 3,
+    "section": "experience",
+    "text": "[{\"title\": \"Store Manager\", \"company\": \"LUXURY CAR CENTER\", \"location\": \"New York\", \"dates\": \"09/2015 to 05/2019\", \"description\": [\"Motivate and coach employees to meet service, sales, and repair goals.\", \"Create and modify employee schedules with service levels in mind.\", \"Recruit and hire top mechanics, service advisors, and sales people.\", \"Maintain detailed logs and reports of services performed, profit, and budget information.\", \"Help out in sales and repair areas as needed and maintain comprehensive current knowledge of operations.\"]}, {\"title\": \"Store Manager\", \"company\": \"JAPAN CAR CENTER\", \"location\": \"New York\", \"dates\": \"09/2014 to 09/2015\", \"description\": [\"Answered customer questions and resolved service issues in a timely manner.\", \"Diagnosed customer issues by asking probing questions and write up repair orders.\", \"Ordered supplies and kept inventory at optimal levels.\", \"Coordinated equipment repairs and maintenance.\"]}]"
+  },
+  {
+    "file": "6.pdf",
+    "chunk_id": 4,
+    "section": "education",
+    "text": "[{\"degree\": \"Bachelor of Science: Automotive Technology\", \"institution\": \"Technical Institute\", \"location\": \"NY\", \"year\": \"2014\"}]"
+  }
+]
