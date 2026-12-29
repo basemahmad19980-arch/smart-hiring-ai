@@ -6,7 +6,7 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: python main_gradio.py
     envVars:
-      - key: OPENROUTER_API_KEY
+      - key: DEEPSEEK_API_KEY
         sync: false
       - key: MODEL
-        value: google/gemma-4-26b-a4b-it:free
+        value: deepseek-flash

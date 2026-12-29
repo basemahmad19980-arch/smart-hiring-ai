@@ -6,21 +6,33 @@ import dotenv
 
 dotenv.load_dotenv()
 
-MODEL=os.getenv(
-        "MODEL"
-)
+DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY")
+
 # =========================
-# OpenRouter Client
+# LLM Client (DeepSeek official API, or OpenRouter fallback)
 # =========================
 
-client = OpenAI(
+if DEEPSEEK_API_KEY:
 
-    base_url="https://openrouter.ai/api/v1",
+    MODEL = os.getenv("MODEL", "deepseek-flash")
 
-    api_key=os.getenv(
-        "OPENROUTER_API_KEY"
+    client = OpenAI(
+        base_url=os.getenv("LLM_BASE_URL", "https://api.deepseek.com"),
+        api_key=DEEPSEEK_API_KEY,
+        timeout=120.0,
+        max_retries=2,
     )
-)
+
+else:
+
+    MODEL = os.getenv("MODEL", "google/gemma-4-26b-a4b-it:free")
+
+    client = OpenAI(
+        base_url="https://openrouter.ai/api/v1",
+        api_key=os.getenv("OPENROUTER_API_KEY"),
+        timeout=120.0,
+        max_retries=2,
+    )
 
 
 
